@@ -2,18 +2,24 @@
   "name": "peterson-dashboard",
   "version": "0.1.0",
   "private": true,
-  "description": "Controfferta Admin Dashboard — private administration dashboard for https://admin.controfferta.it",
+  "description": "Controfferta Admin Dashboard \u2014 private administration dashboard for https://admin.controfferta.it",
   "author": {
     "name": "Rahad Ullah",
     "email": "rahadullah10@gmail.com",
     "url": "https://rahad-ullah.vercel.app"
   },
   "license": "Private",
-  "keywords": ["controfferta", "admin", "dashboard", "nextjs", "react"],
+  "keywords": [
+    "controfferta",
+    "admin",
+    "dashboard",
+    "nextjs",
+    "react"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
